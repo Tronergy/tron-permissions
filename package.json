@@ -1,0 +1,68 @@
+{
+  "name": "tron-permissions",
+  "version": "0.1.0",
+  "description": "Encode and decode the TRON account permission operations bitmap, check a multisig permission update for lockouts, and explain 'is signed by ... but it is not contained of permission'. Offline, no keys, no dependencies.",
+  "keywords": [
+    "tron",
+    "trx",
+    "tronweb",
+    "permission",
+    "permissions",
+    "account-permission",
+    "multisig",
+    "multi-signature",
+    "operations",
+    "bitmap",
+    "active-permission",
+    "permission-id",
+    "updateaccountpermissions",
+    "sigerror",
+    "delegate-resource"
+  ],
+  "license": "MIT",
+  "author": "Tronergy (https://docs.tronergy.io)",
+  "homepage": "https://github.com/Tronergy/tron-permissions#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tronergy/tron-permissions.git"
+  },
+  "bugs": "https://github.com/Tronergy/tron-permissions/issues",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "test:live": "npm run build && LIVE=1 node --test test/live.test.mjs",
+    "test:pack": "npm run build && node scripts/test-pack.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "fast-check": "^4.11.1",
+    "tronweb": "^6.5.1",
+    "typescript": "^7.1.2"
+  }
+}

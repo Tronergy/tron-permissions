@@ -1,0 +1,188 @@
+{
+ "note": "Confirmed AccountPermissionUpdateContract transactions from mainnet, read on 2026-12-24. Two updates of each of two accounts, in order.",
+ "updates": [
+  {
+   "txID": "cd50077fa8ac29d6d3980ccafcfb5a56c8b17c2dbeefea34aa18543388e76027",
+   "block": 89154278,
+   "value": {
+    "owner_address": "41e446f5355b6a1fa7c0ef34ef53ae8068c5303f0c",
+    "owner": {
+     "permission_name": "owner",
+     "threshold": 2,
+     "keys": [
+      {
+       "address": "41e446f5355b6a1fa7c0ef34ef53ae8068c5303f0c",
+       "weight": 2
+      },
+      {
+       "address": "414acda0c7f8f2e7d8876f075614fe11731bdcf332",
+       "weight": 1
+      },
+      {
+       "address": "416f04e43b386cc9c154f2eb6b20fd807e7c5d385f",
+       "weight": 1
+      }
+     ]
+    },
+    "actives": [
+     {
+      "type": "Active",
+      "permission_name": "active",
+      "threshold": 2,
+      "operations": "77ff07c0023ec30f000000000000000000000000000000000000000000000000",
+      "keys": [
+       {
+        "address": "41e446f5355b6a1fa7c0ef34ef53ae8068c5303f0c",
+        "weight": 1
+       },
+       {
+        "address": "414acda0c7f8f2e7d8876f075614fe11731bdcf332",
+        "weight": 1
+       },
+       {
+        "address": "416f04e43b386cc9c154f2eb6b20fd807e7c5d385f",
+        "weight": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "txID": "2a5637db45c8a85481c5def664729bb4ff29d4ea80e2e91876b721f84961ff06",
+   "block": 89154369,
+   "value": {
+    "owner_address": "41e446f5355b6a1fa7c0ef34ef53ae8068c5303f0c",
+    "owner": {
+     "permission_name": "owner",
+     "threshold": 2,
+     "keys": [
+      {
+       "address": "41e446f5355b6a1fa7c0ef34ef53ae8068c5303f0c",
+       "weight": 1
+      },
+      {
+       "address": "414acda0c7f8f2e7d8876f075614fe11731bdcf332",
+       "weight": 1
+      },
+      {
+       "address": "416f04e43b386cc9c154f2eb6b20fd807e7c5d385f",
+       "weight": 1
+      }
+     ]
+    },
+    "actives": [
+     {
+      "type": "Active",
+      "id": 2,
+      "permission_name": "active",
+      "threshold": 2,
+      "operations": "77ff07c0023ec30f000000000000000000000000000000000000000000000000",
+      "keys": [
+       {
+        "address": "41e446f5355b6a1fa7c0ef34ef53ae8068c5303f0c",
+        "weight": 1
+       },
+       {
+        "address": "414acda0c7f8f2e7d8876f075614fe11731bdcf332",
+        "weight": 1
+       },
+       {
+        "address": "416f04e43b386cc9c154f2eb6b20fd807e7c5d385f",
+        "weight": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "txID": "caeeaae926cdc99e54a9c9b1cad8ea646fd085cf812b9bc33cf6770936037276",
+   "block": 89154074,
+   "value": {
+    "owner_address": "41f8d3797266da0c144ef762f0a170ca646a34c333",
+    "owner": {
+     "permission_name": "owner",
+     "threshold": 1,
+     "keys": [
+      {
+       "address": "41f8d3797266da0c144ef762f0a170ca646a34c333",
+       "weight": 1
+      }
+     ]
+    },
+    "actives": [
+     {
+      "type": "Active",
+      "id": 2,
+      "permission_name": "active",
+      "threshold": 2,
+      "operations": "0200008000000000000000000000000000000000000000000000000000000000",
+      "keys": [
+       {
+        "address": "41ae0170999013af265287a8e16c12930072b2bc8a",
+        "weight": 1
+       },
+       {
+        "address": "418c5a5f8960dac51a6e6e9b2dfc7c3c6a7896d358",
+        "weight": 1
+       },
+       {
+        "address": "41de2cf74efc870623569aca6e60f0712df051278a",
+        "weight": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "txID": "7e735555dec7b702492f0a1571eab2a81fccfa49a01bc5d72cf9f87680ae4b8c",
+   "block": 89154319,
+   "value": {
+    "owner_address": "41f8d3797266da0c144ef762f0a170ca646a34c333",
+    "owner": {
+     "permission_name": "owner",
+     "threshold": 2,
+     "keys": [
+      {
+       "address": "41ae0170999013af265287a8e16c12930072b2bc8a",
+       "weight": 1
+      },
+      {
+       "address": "418c5a5f8960dac51a6e6e9b2dfc7c3c6a7896d358",
+       "weight": 1
+      },
+      {
+       "address": "41de2cf74efc870623569aca6e60f0712df051278a",
+       "weight": 1
+      }
+     ]
+    },
+    "actives": [
+     {
+      "type": "Active",
+      "id": 2,
+      "permission_name": "active",
+      "threshold": 2,
+      "operations": "0200008000000000000000000000000000000000000000000000000000000000",
+      "keys": [
+       {
+        "address": "41ae0170999013af265287a8e16c12930072b2bc8a",
+        "weight": 1
+       },
+       {
+        "address": "418c5a5f8960dac51a6e6e9b2dfc7c3c6a7896d358",
+        "weight": 1
+       },
+       {
+        "address": "41de2cf74efc870623569aca6e60f0712df051278a",
+        "weight": 1
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

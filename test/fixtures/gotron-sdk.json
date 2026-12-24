@@ -1,0 +1,1304 @@
+{
+ "types": {
+  "AccountCreateContract": 0,
+  "AccountPermissionUpdateContract": 46,
+  "AccountUpdateContract": 10,
+  "AssetIssueContract": 6,
+  "CancelAllUnfreezeV2Contract": 59,
+  "ClearABIContract": 48,
+  "CreateSmartContract": 30,
+  "CustomContract": 20,
+  "DelegateResourceContract": 57,
+  "ExchangeCreateContract": 41,
+  "ExchangeInjectContract": 42,
+  "ExchangeTransactionContract": 44,
+  "ExchangeWithdrawContract": 43,
+  "FreezeBalanceContract": 11,
+  "FreezeBalanceV2Contract": 54,
+  "GetContract": 32,
+  "MarketCancelOrderContract": 53,
+  "MarketSellAssetContract": 52,
+  "ParticipateAssetIssueContract": 9,
+  "ProposalApproveContract": 17,
+  "ProposalCreateContract": 16,
+  "ProposalDeleteContract": 18,
+  "SetAccountIdContract": 19,
+  "ShieldedTransferContract": 51,
+  "TransferAssetContract": 2,
+  "TransferContract": 1,
+  "TriggerSmartContract": 31,
+  "UnDelegateResourceContract": 58,
+  "UnfreezeAssetContract": 14,
+  "UnfreezeBalanceContract": 12,
+  "UnfreezeBalanceV2Contract": 55,
+  "UpdateAssetContract": 15,
+  "UpdateBrokerageContract": 49,
+  "UpdateEnergyLimitContract": 45,
+  "UpdateSettingContract": 33,
+  "VoteAssetContract": 3,
+  "VoteWitnessContract": 4,
+  "WithdrawBalanceContract": 13,
+  "WithdrawExpireUnfreezeContract": 56,
+  "WitnessCreateContract": 5,
+  "WitnessUpdateContract": 8
+ },
+ "vectors": [
+  {
+   "operations": "0000000000000000000000000000000000000000000000000000000000000000",
+   "names": []
+  },
+  {
+   "operations": "0100000000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract"
+   ]
+  },
+  {
+   "operations": "0200000000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "TransferContract"
+   ]
+  },
+  {
+   "operations": "0400000000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "TransferAssetContract"
+   ]
+  },
+  {
+   "operations": "0800000000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "VoteAssetContract"
+   ]
+  },
+  {
+   "operations": "1000000000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "VoteWitnessContract"
+   ]
+  },
+  {
+   "operations": "2000000000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "WitnessCreateContract"
+   ]
+  },
+  {
+   "operations": "4000000000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "AssetIssueContract"
+   ]
+  },
+  {
+   "operations": "0001000000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "0002000000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "ParticipateAssetIssueContract"
+   ]
+  },
+  {
+   "operations": "0004000000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountUpdateContract"
+   ]
+  },
+  {
+   "operations": "0008000000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "FreezeBalanceContract"
+   ]
+  },
+  {
+   "operations": "0010000000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "UnfreezeBalanceContract"
+   ]
+  },
+  {
+   "operations": "0020000000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "WithdrawBalanceContract"
+   ]
+  },
+  {
+   "operations": "0040000000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "UnfreezeAssetContract"
+   ]
+  },
+  {
+   "operations": "0080000000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "UpdateAssetContract"
+   ]
+  },
+  {
+   "operations": "0000010000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "ProposalCreateContract"
+   ]
+  },
+  {
+   "operations": "0000020000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "ProposalApproveContract"
+   ]
+  },
+  {
+   "operations": "0000040000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "ProposalDeleteContract"
+   ]
+  },
+  {
+   "operations": "0000080000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "SetAccountIdContract"
+   ]
+  },
+  {
+   "operations": "0000100000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "CustomContract"
+   ]
+  },
+  {
+   "operations": "0000004000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "CreateSmartContract"
+   ]
+  },
+  {
+   "operations": "0000008000000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "TriggerSmartContract"
+   ]
+  },
+  {
+   "operations": "0000000001000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "GetContract"
+   ]
+  },
+  {
+   "operations": "0000000002000000000000000000000000000000000000000000000000000000",
+   "names": [
+    "UpdateSettingContract"
+   ]
+  },
+  {
+   "operations": "0000000000020000000000000000000000000000000000000000000000000000",
+   "names": [
+    "ExchangeCreateContract"
+   ]
+  },
+  {
+   "operations": "0000000000040000000000000000000000000000000000000000000000000000",
+   "names": [
+    "ExchangeInjectContract"
+   ]
+  },
+  {
+   "operations": "0000000000080000000000000000000000000000000000000000000000000000",
+   "names": [
+    "ExchangeWithdrawContract"
+   ]
+  },
+  {
+   "operations": "0000000000100000000000000000000000000000000000000000000000000000",
+   "names": [
+    "ExchangeTransactionContract"
+   ]
+  },
+  {
+   "operations": "0000000000200000000000000000000000000000000000000000000000000000",
+   "names": [
+    "UpdateEnergyLimitContract"
+   ]
+  },
+  {
+   "operations": "0000000000400000000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountPermissionUpdateContract"
+   ]
+  },
+  {
+   "operations": "0000000000000100000000000000000000000000000000000000000000000000",
+   "names": [
+    "ClearABIContract"
+   ]
+  },
+  {
+   "operations": "0000000000000200000000000000000000000000000000000000000000000000",
+   "names": [
+    "UpdateBrokerageContract"
+   ]
+  },
+  {
+   "operations": "0000000000000800000000000000000000000000000000000000000000000000",
+   "names": [
+    "ShieldedTransferContract"
+   ]
+  },
+  {
+   "operations": "0000000000001000000000000000000000000000000000000000000000000000",
+   "names": [
+    "MarketSellAssetContract"
+   ]
+  },
+  {
+   "operations": "0000000000002000000000000000000000000000000000000000000000000000",
+   "names": [
+    "MarketCancelOrderContract"
+   ]
+  },
+  {
+   "operations": "0000000000004000000000000000000000000000000000000000000000000000",
+   "names": [
+    "FreezeBalanceV2Contract"
+   ]
+  },
+  {
+   "operations": "0000000000008000000000000000000000000000000000000000000000000000",
+   "names": [
+    "UnfreezeBalanceV2Contract"
+   ]
+  },
+  {
+   "operations": "0000000000000001000000000000000000000000000000000000000000000000",
+   "names": [
+    "WithdrawExpireUnfreezeContract"
+   ]
+  },
+  {
+   "operations": "0000000000000002000000000000000000000000000000000000000000000000",
+   "names": [
+    "DelegateResourceContract"
+   ]
+  },
+  {
+   "operations": "0000000000000004000000000000000000000000000000000000000000000000",
+   "names": [
+    "UnDelegateResourceContract"
+   ]
+  },
+  {
+   "operations": "0000000000000008000000000000000000000000000000000000000000000000",
+   "names": [
+    "CancelAllUnfreezeV2Contract"
+   ]
+  },
+  {
+   "operations": "7d631b0001044a03000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AssetIssueContract",
+    "CustomContract",
+    "DelegateResourceContract",
+    "ExchangeInjectContract",
+    "FreezeBalanceV2Contract",
+    "GetContract",
+    "ParticipateAssetIssueContract",
+    "ProposalApproveContract",
+    "ProposalCreateContract",
+    "SetAccountIdContract",
+    "ShieldedTransferContract",
+    "TransferAssetContract",
+    "UnfreezeAssetContract",
+    "UpdateBrokerageContract",
+    "VoteAssetContract",
+    "VoteWitnessContract",
+    "WithdrawBalanceContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessCreateContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "59510e000140cb01000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountPermissionUpdateContract",
+    "AssetIssueContract",
+    "ClearABIContract",
+    "FreezeBalanceV2Contract",
+    "GetContract",
+    "ProposalApproveContract",
+    "ProposalDeleteContract",
+    "SetAccountIdContract",
+    "ShieldedTransferContract",
+    "UnfreezeAssetContract",
+    "UnfreezeBalanceContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateBrokerageContract",
+    "VoteAssetContract",
+    "VoteWitnessContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "665b1ec0013eb20e000000000000000000000000000000000000000000000000",
+   "names": [
+    "AssetIssueContract",
+    "CancelAllUnfreezeV2Contract",
+    "CreateSmartContract",
+    "CustomContract",
+    "DelegateResourceContract",
+    "ExchangeCreateContract",
+    "ExchangeInjectContract",
+    "ExchangeTransactionContract",
+    "ExchangeWithdrawContract",
+    "FreezeBalanceContract",
+    "GetContract",
+    "MarketCancelOrderContract",
+    "MarketSellAssetContract",
+    "ParticipateAssetIssueContract",
+    "ProposalApproveContract",
+    "ProposalDeleteContract",
+    "SetAccountIdContract",
+    "TransferAssetContract",
+    "TransferContract",
+    "TriggerSmartContract",
+    "UnDelegateResourceContract",
+    "UnfreezeAssetContract",
+    "UnfreezeBalanceContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateBrokerageContract",
+    "UpdateEnergyLimitContract",
+    "WitnessCreateContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "0f9705400378f200000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountPermissionUpdateContract",
+    "AccountUpdateContract",
+    "CreateSmartContract",
+    "ExchangeTransactionContract",
+    "ExchangeWithdrawContract",
+    "FreezeBalanceV2Contract",
+    "GetContract",
+    "MarketCancelOrderContract",
+    "MarketSellAssetContract",
+    "ParticipateAssetIssueContract",
+    "ProposalCreateContract",
+    "ProposalDeleteContract",
+    "TransferAssetContract",
+    "TransferContract",
+    "UnfreezeBalanceContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateAssetContract",
+    "UpdateBrokerageContract",
+    "UpdateEnergyLimitContract",
+    "UpdateSettingContract",
+    "VoteAssetContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "49331c8001609a00000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountPermissionUpdateContract",
+    "AssetIssueContract",
+    "CustomContract",
+    "GetContract",
+    "MarketSellAssetContract",
+    "ParticipateAssetIssueContract",
+    "ProposalDeleteContract",
+    "SetAccountIdContract",
+    "ShieldedTransferContract",
+    "TriggerSmartContract",
+    "UnfreezeBalanceContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateBrokerageContract",
+    "UpdateEnergyLimitContract",
+    "VoteAssetContract",
+    "WithdrawBalanceContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "1045058002243208000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountUpdateContract",
+    "CancelAllUnfreezeV2Contract",
+    "ExchangeInjectContract",
+    "MarketCancelOrderContract",
+    "MarketSellAssetContract",
+    "ProposalCreateContract",
+    "ProposalDeleteContract",
+    "TriggerSmartContract",
+    "UnfreezeAssetContract",
+    "UpdateBrokerageContract",
+    "UpdateEnergyLimitContract",
+    "UpdateSettingContract",
+    "VoteWitnessContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "1b60024000769a0a000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountPermissionUpdateContract",
+    "CancelAllUnfreezeV2Contract",
+    "CreateSmartContract",
+    "DelegateResourceContract",
+    "ExchangeCreateContract",
+    "ExchangeInjectContract",
+    "ExchangeTransactionContract",
+    "MarketSellAssetContract",
+    "ProposalApproveContract",
+    "ShieldedTransferContract",
+    "TransferContract",
+    "UnfreezeAssetContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateBrokerageContract",
+    "UpdateEnergyLimitContract",
+    "VoteAssetContract",
+    "VoteWitnessContract",
+    "WithdrawBalanceContract"
+   ]
+  },
+  {
+   "operations": "684214c00208b101000000000000000000000000000000000000000000000000",
+   "names": [
+    "AssetIssueContract",
+    "ClearABIContract",
+    "CreateSmartContract",
+    "CustomContract",
+    "ExchangeWithdrawContract",
+    "MarketCancelOrderContract",
+    "MarketSellAssetContract",
+    "ParticipateAssetIssueContract",
+    "ProposalDeleteContract",
+    "TriggerSmartContract",
+    "UnfreezeAssetContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateSettingContract",
+    "VoteAssetContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessCreateContract"
+   ]
+  },
+  {
+   "operations": "68700180027e9b0b000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountPermissionUpdateContract",
+    "AssetIssueContract",
+    "CancelAllUnfreezeV2Contract",
+    "ClearABIContract",
+    "DelegateResourceContract",
+    "ExchangeCreateContract",
+    "ExchangeInjectContract",
+    "ExchangeTransactionContract",
+    "ExchangeWithdrawContract",
+    "MarketSellAssetContract",
+    "ProposalCreateContract",
+    "ShieldedTransferContract",
+    "TriggerSmartContract",
+    "UnfreezeAssetContract",
+    "UnfreezeBalanceContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateBrokerageContract",
+    "UpdateEnergyLimitContract",
+    "UpdateSettingContract",
+    "VoteAssetContract",
+    "WithdrawBalanceContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessCreateContract"
+   ]
+  },
+  {
+   "operations": "20f211c00150120a000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountPermissionUpdateContract",
+    "CancelAllUnfreezeV2Contract",
+    "CreateSmartContract",
+    "CustomContract",
+    "DelegateResourceContract",
+    "ExchangeTransactionContract",
+    "GetContract",
+    "MarketSellAssetContract",
+    "ParticipateAssetIssueContract",
+    "ProposalCreateContract",
+    "TriggerSmartContract",
+    "UnfreezeAssetContract",
+    "UnfreezeBalanceContract",
+    "UpdateAssetContract",
+    "UpdateBrokerageContract",
+    "WithdrawBalanceContract",
+    "WitnessCreateContract"
+   ]
+  },
+  {
+   "operations": "293b0e000116da04000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "ExchangeCreateContract",
+    "ExchangeInjectContract",
+    "ExchangeTransactionContract",
+    "FreezeBalanceContract",
+    "FreezeBalanceV2Contract",
+    "GetContract",
+    "MarketSellAssetContract",
+    "ParticipateAssetIssueContract",
+    "ProposalApproveContract",
+    "ProposalDeleteContract",
+    "SetAccountIdContract",
+    "ShieldedTransferContract",
+    "UnDelegateResourceContract",
+    "UnfreezeBalanceContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateBrokerageContract",
+    "VoteAssetContract",
+    "WithdrawBalanceContract",
+    "WitnessCreateContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "44b20c00023c4308000000000000000000000000000000000000000000000000",
+   "names": [
+    "AssetIssueContract",
+    "CancelAllUnfreezeV2Contract",
+    "ClearABIContract",
+    "ExchangeInjectContract",
+    "ExchangeTransactionContract",
+    "ExchangeWithdrawContract",
+    "FreezeBalanceV2Contract",
+    "ParticipateAssetIssueContract",
+    "ProposalDeleteContract",
+    "SetAccountIdContract",
+    "TransferAssetContract",
+    "UnfreezeBalanceContract",
+    "UpdateAssetContract",
+    "UpdateBrokerageContract",
+    "UpdateEnergyLimitContract",
+    "UpdateSettingContract",
+    "WithdrawBalanceContract"
+   ]
+  },
+  {
+   "operations": "45231a0002667b0c000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountPermissionUpdateContract",
+    "AssetIssueContract",
+    "CancelAllUnfreezeV2Contract",
+    "ClearABIContract",
+    "CustomContract",
+    "ExchangeCreateContract",
+    "ExchangeInjectContract",
+    "FreezeBalanceV2Contract",
+    "MarketCancelOrderContract",
+    "MarketSellAssetContract",
+    "ParticipateAssetIssueContract",
+    "ProposalApproveContract",
+    "SetAccountIdContract",
+    "ShieldedTransferContract",
+    "TransferAssetContract",
+    "UnDelegateResourceContract",
+    "UpdateBrokerageContract",
+    "UpdateEnergyLimitContract",
+    "UpdateSettingContract",
+    "WithdrawBalanceContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "610e0e400200130d000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountUpdateContract",
+    "AssetIssueContract",
+    "CancelAllUnfreezeV2Contract",
+    "ClearABIContract",
+    "CreateSmartContract",
+    "FreezeBalanceContract",
+    "MarketSellAssetContract",
+    "ParticipateAssetIssueContract",
+    "ProposalApproveContract",
+    "ProposalDeleteContract",
+    "SetAccountIdContract",
+    "UnDelegateResourceContract",
+    "UpdateBrokerageContract",
+    "UpdateSettingContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessCreateContract"
+   ]
+  },
+  {
+   "operations": "58c416c00272db0c000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountPermissionUpdateContract",
+    "AccountUpdateContract",
+    "AssetIssueContract",
+    "CancelAllUnfreezeV2Contract",
+    "ClearABIContract",
+    "CreateSmartContract",
+    "CustomContract",
+    "ExchangeCreateContract",
+    "ExchangeTransactionContract",
+    "FreezeBalanceV2Contract",
+    "MarketSellAssetContract",
+    "ProposalApproveContract",
+    "ProposalDeleteContract",
+    "ShieldedTransferContract",
+    "TriggerSmartContract",
+    "UnDelegateResourceContract",
+    "UnfreezeAssetContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateAssetContract",
+    "UpdateBrokerageContract",
+    "UpdateEnergyLimitContract",
+    "UpdateSettingContract",
+    "VoteAssetContract",
+    "VoteWitnessContract"
+   ]
+  },
+  {
+   "operations": "318d04c00322fb06000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountUpdateContract",
+    "ClearABIContract",
+    "CreateSmartContract",
+    "DelegateResourceContract",
+    "ExchangeCreateContract",
+    "FreezeBalanceContract",
+    "FreezeBalanceV2Contract",
+    "GetContract",
+    "MarketCancelOrderContract",
+    "MarketSellAssetContract",
+    "ProposalDeleteContract",
+    "ShieldedTransferContract",
+    "TriggerSmartContract",
+    "UnDelegateResourceContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateAssetContract",
+    "UpdateBrokerageContract",
+    "UpdateEnergyLimitContract",
+    "UpdateSettingContract",
+    "VoteWitnessContract",
+    "WitnessCreateContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "3ded04c00134b00f000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountUpdateContract",
+    "CancelAllUnfreezeV2Contract",
+    "CreateSmartContract",
+    "DelegateResourceContract",
+    "ExchangeInjectContract",
+    "ExchangeTransactionContract",
+    "FreezeBalanceContract",
+    "GetContract",
+    "MarketCancelOrderContract",
+    "MarketSellAssetContract",
+    "ProposalDeleteContract",
+    "TransferAssetContract",
+    "TriggerSmartContract",
+    "UnDelegateResourceContract",
+    "UnfreezeAssetContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateAssetContract",
+    "UpdateEnergyLimitContract",
+    "VoteAssetContract",
+    "VoteWitnessContract",
+    "WithdrawBalanceContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessCreateContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "72731e80010ce801000000000000000000000000000000000000000000000000",
+   "names": [
+    "AssetIssueContract",
+    "CustomContract",
+    "ExchangeInjectContract",
+    "ExchangeWithdrawContract",
+    "FreezeBalanceV2Contract",
+    "GetContract",
+    "MarketCancelOrderContract",
+    "ParticipateAssetIssueContract",
+    "ProposalApproveContract",
+    "ProposalDeleteContract",
+    "SetAccountIdContract",
+    "ShieldedTransferContract",
+    "TransferContract",
+    "TriggerSmartContract",
+    "UnfreezeAssetContract",
+    "UnfreezeBalanceContract",
+    "UnfreezeBalanceV2Contract",
+    "VoteWitnessContract",
+    "WithdrawBalanceContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessCreateContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "20fb1b40014ccb0f000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountPermissionUpdateContract",
+    "CancelAllUnfreezeV2Contract",
+    "ClearABIContract",
+    "CreateSmartContract",
+    "CustomContract",
+    "DelegateResourceContract",
+    "ExchangeInjectContract",
+    "ExchangeWithdrawContract",
+    "FreezeBalanceContract",
+    "FreezeBalanceV2Contract",
+    "GetContract",
+    "ParticipateAssetIssueContract",
+    "ProposalApproveContract",
+    "ProposalCreateContract",
+    "SetAccountIdContract",
+    "ShieldedTransferContract",
+    "UnDelegateResourceContract",
+    "UnfreezeAssetContract",
+    "UnfreezeBalanceContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateAssetContract",
+    "UpdateBrokerageContract",
+    "WithdrawBalanceContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessCreateContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "78a70a000176f00d000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountPermissionUpdateContract",
+    "AccountUpdateContract",
+    "AssetIssueContract",
+    "CancelAllUnfreezeV2Contract",
+    "ExchangeCreateContract",
+    "ExchangeInjectContract",
+    "ExchangeTransactionContract",
+    "FreezeBalanceV2Contract",
+    "GetContract",
+    "MarketCancelOrderContract",
+    "MarketSellAssetContract",
+    "ParticipateAssetIssueContract",
+    "ProposalApproveContract",
+    "SetAccountIdContract",
+    "UnDelegateResourceContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateAssetContract",
+    "UpdateEnergyLimitContract",
+    "VoteAssetContract",
+    "VoteWitnessContract",
+    "WithdrawBalanceContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessCreateContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "5afb188000706102000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountPermissionUpdateContract",
+    "AssetIssueContract",
+    "ClearABIContract",
+    "CustomContract",
+    "DelegateResourceContract",
+    "ExchangeTransactionContract",
+    "FreezeBalanceContract",
+    "FreezeBalanceV2Contract",
+    "MarketCancelOrderContract",
+    "ParticipateAssetIssueContract",
+    "SetAccountIdContract",
+    "TransferContract",
+    "TriggerSmartContract",
+    "UnfreezeAssetContract",
+    "UnfreezeBalanceContract",
+    "UpdateAssetContract",
+    "UpdateEnergyLimitContract",
+    "VoteAssetContract",
+    "VoteWitnessContract",
+    "WithdrawBalanceContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "3d3e07400340910c000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountPermissionUpdateContract",
+    "AccountUpdateContract",
+    "CancelAllUnfreezeV2Contract",
+    "ClearABIContract",
+    "CreateSmartContract",
+    "FreezeBalanceContract",
+    "GetContract",
+    "MarketSellAssetContract",
+    "ParticipateAssetIssueContract",
+    "ProposalApproveContract",
+    "ProposalCreateContract",
+    "ProposalDeleteContract",
+    "TransferAssetContract",
+    "UnDelegateResourceContract",
+    "UnfreezeBalanceContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateSettingContract",
+    "VoteAssetContract",
+    "VoteWitnessContract",
+    "WithdrawBalanceContract",
+    "WitnessCreateContract"
+   ]
+  },
+  {
+   "operations": "2e8f09400122c801000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountUpdateContract",
+    "CreateSmartContract",
+    "ExchangeCreateContract",
+    "FreezeBalanceContract",
+    "FreezeBalanceV2Contract",
+    "GetContract",
+    "ParticipateAssetIssueContract",
+    "ProposalCreateContract",
+    "SetAccountIdContract",
+    "ShieldedTransferContract",
+    "TransferAssetContract",
+    "TransferContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateAssetContract",
+    "UpdateEnergyLimitContract",
+    "VoteAssetContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessCreateContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "5d59080002446809000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountPermissionUpdateContract",
+    "AssetIssueContract",
+    "CancelAllUnfreezeV2Contract",
+    "ExchangeInjectContract",
+    "FreezeBalanceContract",
+    "FreezeBalanceV2Contract",
+    "MarketCancelOrderContract",
+    "SetAccountIdContract",
+    "ShieldedTransferContract",
+    "TransferAssetContract",
+    "UnfreezeAssetContract",
+    "UnfreezeBalanceContract",
+    "UpdateSettingContract",
+    "VoteAssetContract",
+    "VoteWitnessContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "110d108001429802000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountPermissionUpdateContract",
+    "AccountUpdateContract",
+    "CustomContract",
+    "DelegateResourceContract",
+    "ExchangeCreateContract",
+    "FreezeBalanceContract",
+    "GetContract",
+    "MarketSellAssetContract",
+    "ShieldedTransferContract",
+    "TriggerSmartContract",
+    "UnfreezeBalanceV2Contract",
+    "VoteWitnessContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "54c0098001326103000000000000000000000000000000000000000000000000",
+   "names": [
+    "AssetIssueContract",
+    "ClearABIContract",
+    "DelegateResourceContract",
+    "ExchangeCreateContract",
+    "ExchangeTransactionContract",
+    "FreezeBalanceV2Contract",
+    "GetContract",
+    "MarketCancelOrderContract",
+    "ProposalCreateContract",
+    "SetAccountIdContract",
+    "TransferAssetContract",
+    "TriggerSmartContract",
+    "UnfreezeAssetContract",
+    "UpdateAssetContract",
+    "UpdateEnergyLimitContract",
+    "VoteWitnessContract",
+    "WithdrawExpireUnfreezeContract"
+   ]
+  },
+  {
+   "operations": "152f03c0024e8302000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountPermissionUpdateContract",
+    "AccountUpdateContract",
+    "ClearABIContract",
+    "CreateSmartContract",
+    "DelegateResourceContract",
+    "ExchangeCreateContract",
+    "ExchangeInjectContract",
+    "ExchangeWithdrawContract",
+    "FreezeBalanceContract",
+    "ParticipateAssetIssueContract",
+    "ProposalApproveContract",
+    "ProposalCreateContract",
+    "TransferAssetContract",
+    "TriggerSmartContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateBrokerageContract",
+    "UpdateSettingContract",
+    "VoteWitnessContract",
+    "WithdrawBalanceContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "08e111400130930b000000000000000000000000000000000000000000000000",
+   "names": [
+    "CancelAllUnfreezeV2Contract",
+    "ClearABIContract",
+    "CreateSmartContract",
+    "CustomContract",
+    "DelegateResourceContract",
+    "ExchangeTransactionContract",
+    "GetContract",
+    "MarketSellAssetContract",
+    "ProposalCreateContract",
+    "UnfreezeAssetContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateAssetContract",
+    "UpdateBrokerageContract",
+    "UpdateEnergyLimitContract",
+    "VoteAssetContract",
+    "WithdrawBalanceContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "1d3e188003382907000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountUpdateContract",
+    "ClearABIContract",
+    "CustomContract",
+    "DelegateResourceContract",
+    "ExchangeTransactionContract",
+    "ExchangeWithdrawContract",
+    "FreezeBalanceContract",
+    "GetContract",
+    "MarketCancelOrderContract",
+    "ParticipateAssetIssueContract",
+    "SetAccountIdContract",
+    "ShieldedTransferContract",
+    "TransferAssetContract",
+    "TriggerSmartContract",
+    "UnDelegateResourceContract",
+    "UnfreezeBalanceContract",
+    "UpdateEnergyLimitContract",
+    "UpdateSettingContract",
+    "VoteAssetContract",
+    "VoteWitnessContract",
+    "WithdrawBalanceContract",
+    "WithdrawExpireUnfreezeContract"
+   ]
+  },
+  {
+   "operations": "148c0fc001161807000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountUpdateContract",
+    "CreateSmartContract",
+    "DelegateResourceContract",
+    "ExchangeCreateContract",
+    "ExchangeInjectContract",
+    "ExchangeTransactionContract",
+    "FreezeBalanceContract",
+    "GetContract",
+    "MarketSellAssetContract",
+    "ProposalApproveContract",
+    "ProposalCreateContract",
+    "ProposalDeleteContract",
+    "SetAccountIdContract",
+    "ShieldedTransferContract",
+    "TransferAssetContract",
+    "TriggerSmartContract",
+    "UnDelegateResourceContract",
+    "UpdateAssetContract",
+    "VoteWitnessContract",
+    "WithdrawExpireUnfreezeContract"
+   ]
+  },
+  {
+   "operations": "4fd006c00042f105000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountPermissionUpdateContract",
+    "AssetIssueContract",
+    "ClearABIContract",
+    "CreateSmartContract",
+    "ExchangeCreateContract",
+    "FreezeBalanceV2Contract",
+    "MarketCancelOrderContract",
+    "MarketSellAssetContract",
+    "ProposalApproveContract",
+    "ProposalDeleteContract",
+    "TransferAssetContract",
+    "TransferContract",
+    "TriggerSmartContract",
+    "UnDelegateResourceContract",
+    "UnfreezeAssetContract",
+    "UnfreezeBalanceContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateAssetContract",
+    "VoteAssetContract",
+    "WithdrawExpireUnfreezeContract"
+   ]
+  },
+  {
+   "operations": "7f250f8001763102000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountPermissionUpdateContract",
+    "AccountUpdateContract",
+    "AssetIssueContract",
+    "ClearABIContract",
+    "DelegateResourceContract",
+    "ExchangeCreateContract",
+    "ExchangeInjectContract",
+    "ExchangeTransactionContract",
+    "GetContract",
+    "MarketCancelOrderContract",
+    "MarketSellAssetContract",
+    "ProposalApproveContract",
+    "ProposalCreateContract",
+    "ProposalDeleteContract",
+    "SetAccountIdContract",
+    "TransferAssetContract",
+    "TransferContract",
+    "TriggerSmartContract",
+    "UpdateEnergyLimitContract",
+    "VoteAssetContract",
+    "VoteWitnessContract",
+    "WithdrawBalanceContract",
+    "WitnessCreateContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "2aa21d800234290d000000000000000000000000000000000000000000000000",
+   "names": [
+    "CancelAllUnfreezeV2Contract",
+    "ClearABIContract",
+    "CustomContract",
+    "ExchangeInjectContract",
+    "ExchangeTransactionContract",
+    "MarketCancelOrderContract",
+    "ParticipateAssetIssueContract",
+    "ProposalCreateContract",
+    "ProposalDeleteContract",
+    "SetAccountIdContract",
+    "ShieldedTransferContract",
+    "TransferContract",
+    "TriggerSmartContract",
+    "UnDelegateResourceContract",
+    "UpdateAssetContract",
+    "UpdateEnergyLimitContract",
+    "UpdateSettingContract",
+    "VoteAssetContract",
+    "WithdrawBalanceContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessCreateContract"
+   ]
+  },
+  {
+   "operations": "59041900024ca805000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountPermissionUpdateContract",
+    "AccountUpdateContract",
+    "AssetIssueContract",
+    "CustomContract",
+    "ExchangeInjectContract",
+    "ExchangeWithdrawContract",
+    "MarketCancelOrderContract",
+    "ProposalCreateContract",
+    "SetAccountIdContract",
+    "ShieldedTransferContract",
+    "UnDelegateResourceContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateSettingContract",
+    "VoteAssetContract",
+    "VoteWitnessContract",
+    "WithdrawExpireUnfreezeContract"
+   ]
+  },
+  {
+   "operations": "3d210e8000421002000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountPermissionUpdateContract",
+    "DelegateResourceContract",
+    "ExchangeCreateContract",
+    "MarketSellAssetContract",
+    "ProposalApproveContract",
+    "ProposalDeleteContract",
+    "SetAccountIdContract",
+    "TransferAssetContract",
+    "TriggerSmartContract",
+    "VoteAssetContract",
+    "VoteWitnessContract",
+    "WithdrawBalanceContract",
+    "WitnessCreateContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "2fab198000620003000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountPermissionUpdateContract",
+    "CustomContract",
+    "DelegateResourceContract",
+    "ExchangeCreateContract",
+    "FreezeBalanceContract",
+    "ParticipateAssetIssueContract",
+    "ProposalCreateContract",
+    "SetAccountIdContract",
+    "TransferAssetContract",
+    "TransferContract",
+    "TriggerSmartContract",
+    "UpdateAssetContract",
+    "UpdateEnergyLimitContract",
+    "VoteAssetContract",
+    "WithdrawBalanceContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessCreateContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "43c415800036a30b000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AccountUpdateContract",
+    "AssetIssueContract",
+    "CancelAllUnfreezeV2Contract",
+    "ClearABIContract",
+    "CustomContract",
+    "DelegateResourceContract",
+    "ExchangeCreateContract",
+    "ExchangeInjectContract",
+    "ExchangeTransactionContract",
+    "MarketCancelOrderContract",
+    "ProposalCreateContract",
+    "ProposalDeleteContract",
+    "TransferContract",
+    "TriggerSmartContract",
+    "UnfreezeAssetContract",
+    "UnfreezeBalanceV2Contract",
+    "UpdateAssetContract",
+    "UpdateBrokerageContract",
+    "UpdateEnergyLimitContract",
+    "WithdrawExpireUnfreezeContract"
+   ]
+  },
+  {
+   "operations": "6dc30b400316390c000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountCreateContract",
+    "AssetIssueContract",
+    "CancelAllUnfreezeV2Contract",
+    "ClearABIContract",
+    "CreateSmartContract",
+    "ExchangeCreateContract",
+    "ExchangeInjectContract",
+    "ExchangeTransactionContract",
+    "GetContract",
+    "MarketCancelOrderContract",
+    "MarketSellAssetContract",
+    "ParticipateAssetIssueContract",
+    "ProposalApproveContract",
+    "ProposalCreateContract",
+    "SetAccountIdContract",
+    "ShieldedTransferContract",
+    "TransferAssetContract",
+    "UnDelegateResourceContract",
+    "UnfreezeAssetContract",
+    "UpdateAssetContract",
+    "UpdateSettingContract",
+    "VoteAssetContract",
+    "WitnessCreateContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "688f084001423a05000000000000000000000000000000000000000000000000",
+   "names": [
+    "AccountPermissionUpdateContract",
+    "AccountUpdateContract",
+    "AssetIssueContract",
+    "CreateSmartContract",
+    "ExchangeCreateContract",
+    "FreezeBalanceContract",
+    "GetContract",
+    "MarketCancelOrderContract",
+    "MarketSellAssetContract",
+    "ParticipateAssetIssueContract",
+    "SetAccountIdContract",
+    "ShieldedTransferContract",
+    "UnDelegateResourceContract",
+    "UpdateAssetContract",
+    "UpdateBrokerageContract",
+    "VoteAssetContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessCreateContract",
+    "WitnessUpdateContract"
+   ]
+  },
+  {
+   "operations": "209910000002580b000000000000000000000000000000000000000000000000",
+   "names": [
+    "CancelAllUnfreezeV2Contract",
+    "CustomContract",
+    "DelegateResourceContract",
+    "ExchangeCreateContract",
+    "FreezeBalanceContract",
+    "FreezeBalanceV2Contract",
+    "MarketSellAssetContract",
+    "ShieldedTransferContract",
+    "UnfreezeBalanceContract",
+    "UpdateAssetContract",
+    "WithdrawExpireUnfreezeContract",
+    "WitnessCreateContract",
+    "WitnessUpdateContract"
+   ]
+  }
+ ],
+ "version": "v0.27.1"
+}
