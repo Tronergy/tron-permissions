@@ -120,7 +120,7 @@ test('lint: you_lose_owner', () => {
   assert.deepEqual(lint(toB), [], 'without before and myAddresses it cannot be known')
 
   const shared = update({ owner: owner([key(A), key(B), key(C)], 2), actives: [active([key(A)], 1, DEFAULT)] })
-  assert.deepEqual(lint(shared, { myAddresses: [A] }), ['warning you_lose_owner 0', 'warning broad_rights 2'])
+  assert.deepEqual(lint(shared, { myAddresses: [A] }), ['warning you_lose_owner 0', 'warning can_change_permissions 0', 'warning broad_rights 2'])
   assert.deepEqual(lint({ ...shared, actives: [active([key(A), key(B)], 2)] }, { myAddresses: [A, B] }), [])
 })
 
@@ -153,9 +153,34 @@ test('lint: can_change_permissions', () => {
   assert.deepEqual(lint(accounts.allowsBit46), ['warning can_change_permissions 2'])
 })
 
+test('lint: a new owner key that can act alone', () => {
+  const shared = update({ owner: owner([key(A), key(B)]) })
+  assert.deepEqual(lint(shared, { myAddresses: [A] }), ['warning can_change_permissions 0'])
+  assert.deepEqual(lint(shared, { before: account() }), ['warning can_change_permissions 0'])
+  assert.match(lintPermissions(shared, { myAddresses: [A] })[0].message, new RegExp(B))
+  assert.deepEqual(lint(shared, { myAddresses: [A, B] }), [])
+  assert.deepEqual(lint(shared, { before: shared, myAddresses: [A] }), [], 'it could before')
+  assert.deepEqual(lint(update({ owner: owner([key(A, 2), key(B)], 2) }), { myAddresses: [A] }), [])
+  // Same keys, but the threshold drops from 2 to 1.
+  const before = account({ owner_permission: owner([key(A), key(B)], 2) })
+  assert.deepEqual(lint(shared, { before, myAddresses: [A] }), ['warning can_change_permissions 0'])
+})
+
+test('a failed read never passes as an account', () => {
+  assert.throws(() => lintPermissions(update(), { before: null }), TypeError)
+  assert.throws(() => lintPermissions(update(), { before: {} }), /does not exist on the chain/)
+  for (const answer of [{ Error: 'request rate exceeded: \u592a\u591a' }, { success: false, statusCode: 429 }]) {
+    assert.throws(() => describePermissions(answer), /not the JSON of an account.*error/)
+  }
+  for (const answer of [null, undefined, '<html>429</html>']) assert.throws(() => describePermissions(answer), TypeError)
+})
+
 test('lint: broad_rights', () => {
   assert.deepEqual(lint(update({ actives: [active([key(B)], 1, DEFAULT)] })), ['warning broad_rights 2'])
-  assert.deepEqual(lint(update({ actives: [active([key(B)], 1, encodeOperations(['TransferContract', 'TriggerSmartContract']))] })), [])
+  assert.deepEqual(lint(update({ actives: [active([key(B)], 1, encodeOperations(['TriggerSmartContract']))] })), ['warning broad_rights 2'])
+  assert.deepEqual(lint(update({ actives: [active([key(B)], 1, encodeOperations(['TransferContract', 'DelegateResourceContract']))] })), [])
+  // The default bitmap from before Stake 2.0 can empty an account too.
+  assert.deepEqual(lint(update({ actives: [active([key(B)], 1, accounts.accountFrom2020.active_permission[0].operations)] })), ['warning broad_rights 2'])
   // One of two owner keys is enough for the active permission, but not for the owner permission.
   assert.deepEqual(lint(update({ owner: owner([key(A), key(B)], 2), actives: [active([key(A), key(B)], 1, DEFAULT)] })), ['warning broad_rights 2'])
   assert.deepEqual(lint(update({ owner: owner([key(A), key(B)], 2), actives: [active([key(A), key(B)], 2, DEFAULT)] })), [])

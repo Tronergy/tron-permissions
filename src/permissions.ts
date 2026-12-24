@@ -12,7 +12,10 @@ export interface PermissionJson {
   keys?: { address: string; weight?: Integer }[]
 }
 
-/** The answer of wallet/getaccount or tronWeb.trx.getAccount. Other fields are ignored. */
+/**
+ * The answer of wallet/getaccount or tronWeb.trx.getUnconfirmedAccount. Other fields are ignored.
+ * tronWeb.trx.getAccount reads the last confirmed block, so it misses a change of the last minute.
+ */
 export interface AccountJson {
   address?: string
   is_witness?: boolean
@@ -93,8 +96,11 @@ export function parseSource(source: PermissionSource): ParsedSource {
 
   const account = source as AccountJson
   if (!account.address) {
+    const fields = Object.keys(account)
     throw new TypeError(
-      'The account JSON has no address. getaccount answers {} for an address that does not exist on the chain yet.',
+      fields.length === 0
+        ? 'The account JSON has no address. getaccount answers {} for an address that does not exist on the chain yet.'
+        : `This is not the JSON of an account: it has no address, only ${fields.slice(0, 5).join(', ')}. The node may have answered with an error.`,
     )
   }
   // An account without a stored owner permission is controlled by its own address.

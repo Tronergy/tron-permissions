@@ -41,9 +41,6 @@ const REFUSED_ON_MAINNET: readonly ContractName[] = [
   'MarketCancelOrderContract',
 ]
 
-// Together these reach all TRX, all tokens and everything staked.
-const FULL_CONTROL: readonly ContractName[] = ['TransferContract', 'TriggerSmartContract', 'UnfreezeBalanceV2Contract']
-
 const title = ({ id, type, name }: PermissionInfo) =>
   type === 'active' ? `Active permission ${id}${name ? ` "${name}"` : ''}` : `The ${type} permission`
 
@@ -65,7 +62,8 @@ function usableWithoutOwner(active: PermissionInfo, owner: PermissionInfo | unde
  */
 export function lintPermissions(after: PermissionSource, options: LintOptions = {}): LintIssue[] {
   const next = parseSource(after)
-  const old = options.before && parseSource(options.before)
+  // Not `options.before &&`: a null from a failed read must throw, not switch the checks off.
+  const old = options.before === undefined ? undefined : parseSource(options.before)
   const issues: LintIssue[] = []
   const report = (level: LintIssue['level'], code: LintCode, permissionId: number, message: string) =>
     issues.push({ level, code, message, permissionId })
@@ -133,6 +131,13 @@ export function lintPermissions(after: PermissionSource, options: LintOptions = 
     } else if (mine && !reachesThreshold(owner, mine)) {
       report('warning', 'you_lose_owner', 0, `${who} do not reach the owner threshold of ${owner.threshold} without other signers.`)
     }
+    const others = owner.keys.map(({ address }) => addressToHex(address)).filter((address) => !mine?.includes(address))
+    const oldOwner = old?.permissions.find(({ type }) => type === 'owner')
+    const couldBefore = oldOwner !== undefined && reachesThreshold(oldOwner, others)
+    if (mine?.some((address) => keyWeight(owner, address) > 0) && others.length > 0 && reachesThreshold(owner, others) && !couldBefore) {
+      const list = owner.keys.filter(({ address }) => others.includes(addressToHex(address))).map(({ address }) => address).join(', ')
+      report('warning', 'can_change_permissions', 0, `${list} can act as owner without ${options.myAddresses ? 'your addresses' : 'the current owner keys'}, replace every key and take the account.`)
+    }
   }
 
   for (const active of actives) {
@@ -141,8 +146,8 @@ export function lintPermissions(after: PermissionSource, options: LintOptions = 
     if (operations.includes('AccountPermissionUpdateContract')) {
       report(others ? 'error' : 'warning', 'can_change_permissions', active.id, `${title(active)} allows AccountPermissionUpdateContract${others ? ', so keys that are not the owner can replace the owner and take the account' : ''}.`)
     }
-    if (others && FULL_CONTROL.every((name) => operations.includes(name))) {
-      report('warning', 'broad_rights', active.id, `${title(active)} lets keys that are not the owner send TRX, call any contract and unstake, so they can empty the account. Allow only what the key needs.`)
+    if (others && operations.includes('TriggerSmartContract')) {
+      report('warning', 'broad_rights', active.id, `${title(active)} lets keys that are not the owner call any contract, so they can move all tokens and TRX. A permission cannot be limited to one contract or amount.`)
     }
     if (active.unknownBits?.length) {
       report('error', 'unknown_operation', active.id, `${title(active)} sets bits without a known contract type: ${active.unknownBits.join(', ')}. The network refuses bits it does not know.`)

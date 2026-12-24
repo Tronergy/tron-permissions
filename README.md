@@ -78,7 +78,7 @@ It prints:
   {
     level: 'warning',
     code: 'broad_rights',
-    message: 'Active permission 2 "active" lets keys that are not the owner send TRX, call any contract and unstake, so they can empty the account. Allow only what the key needs.',
+    message: 'Active permission 2 "active" lets keys that are not the owner call any contract, so they can move all tokens and TRX. A permission cannot be limited to one contract or amount.',
     permissionId: 2
   }
 ]
@@ -158,8 +158,8 @@ An account can also have an old bitmap. The default active permission of [an acc
 | `you_lose_owner` | error | None of your addresses is in the new owner permission. A warning if they are, but need other signers |
 | `threshold_unreachable` | error | All keys together have less weight than the threshold |
 | `permission_removed` | error or warning | The update leaves out the owner, the witness or all active permissions (the network refuses it), or an active permission id that exists now (warning) |
-| `can_change_permissions` | error | An active permission allows `AccountPermissionUpdateContract`, so its keys can take the account. A warning if only owner keys can use it |
-| `broad_rights` | warning | Keys that are not the owner may send TRX, call any contract and unstake |
+| `can_change_permissions` | error or warning | An active permission allows `AccountPermissionUpdateContract`, so its keys can take the account. A warning if only owner keys can use it, or if new owner keys can act without yours |
+| `broad_rights` | warning | Keys that are not the owner may use `TriggerSmartContract`. It is needed to send USDT, but it reaches every contract, all tokens and, as call value, all TRX |
 | `duplicate_key` | error | An address is listed twice in one permission |
 | `too_many_keys` | error | More than 5 keys |
 | `unknown_operation` | error or warning | A bit without a known contract type. A warning for the three named types that mainnet refuses |
@@ -175,13 +175,13 @@ Input that cannot be read, such as a broken address or a bitmap that is not 32 b
 - For every bit, the bitmap is compared with the result of java-tron's own [`checkPermissionOperations`](https://github.com/tronprotocol/java-tron/blob/d0c6f76fc811345e82d0567b61f4528156345ab5/chainbase/src/main/java/org/tron/common/utils/WalletUtil.java), and for every type with [gotron-sdk](https://github.com/fbsobreira/gotron-sdk) 0.27.1. If you use Go, use gotron-sdk: it does this well. `oracle/run.sh` repeats both.
 - The rules in lint come from [`AccountPermissionUpdateActuator`](https://github.com/tronprotocol/java-tron/blob/d0c6f76fc811345e82d0567b61f4528156345ab5/actuator/src/main/java/org/tron/core/actuator/AccountPermissionUpdateActuator.java), and the order in `diagnoseSigner` from [`TransactionCapsule`](https://github.com/tronprotocol/java-tron/blob/d0c6f76fc811345e82d0567b61f4528156345ab5/chainbase/src/main/java/org/tron/core/capsule/TransactionCapsule.java).
 - On 24 December 2026 we asked a mainnet node about bits 0 to 69, one by one. It accepted 38 of the 41 named types. It refused 51, 52 and 53 (`ShieldedTransferContract`, `MarketSellAssetContract`, `MarketCancelOrderContract`) and every bit without a name.
-- The examples in the [TRON multi-signature docs](https://developers.tron.network/docs/multi-signature), recorded mainnet accounts, and the cases from [java-tron 6468](https://github.com/tronprotocol/java-tron/issues/6468), [java-tron 4944](https://github.com/tronprotocol/java-tron/issues/4944), [tronweb 525](https://github.com/tronprotocol/tronweb/issues/525) and [tronpy 70](https://github.com/andelf/tronpy/issues/70) are tests.
+- The examples in the [TRON multi-signature docs](https://developers.tron.network/docs/multi-signature), recorded mainnet accounts, and the cases from [java-tron 6468](https://github.com/tronprotocol/java-tron/issues/6468), [java-tron 4944](https://github.com/tronprotocol/java-tron/issues/4944), [tronweb 525](https://github.com/tronprotocol/tronweb/issues/525) and [tronpy 70](https://github.com/bitcart/tronpy/issues/70) are tests.
 
 `npm test` runs offline. `npm run test:live` reads GitHub and a public node.
 
 ## Limits
 
-- The library knows only the JSON you give it. If the account changed after you read it, read it again.
+- The library knows only the JSON you give it. If the account changed after you read it, read it again. With TronWeb use `tronWeb.trx.getUnconfirmedAccount(address)`: `getAccount` reads the last confirmed block, which is about a minute old.
 - It does not know who holds a key. An address you list in `myAddresses` counts as yours.
 - It does not check the base58 checksum of an address, because it holds no crypto code. TronWeb does: `TronWeb.isAddress(address)`.
 - It does not recover signers. Use `tronWeb.trx.ecRecover(signedTransaction)`.
@@ -191,7 +191,7 @@ Input that cannot be read, such as a broken address or a bitmap that is not 32 b
 
 ## About Tronergy
 
-[Tronergy](https://docs.tronergy.io) made this library. We rent out TRON energy. The library needs neither us nor rented energy, and it sends nothing to anyone.
+[Tronergy](https://docs.tronergy.io) made this library. It is not an official TRON project. We rent out TRON energy. The library needs neither us nor rented energy, and it sends nothing to anyone.
 
 A key limited to `DelegateResourceContract` and `UnDelegateResourceContract`, as in the first example, is useful in any energy setup, also with your own staked TRX. Renting energy can help if you send many token transfers and have no staked TRX. It does not help with permission updates: their fee is paid in TRX, whatever energy you have. It also does not help if your own stake already covers your transfers.
 
