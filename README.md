@@ -12,7 +12,7 @@ This library turns contract type names into the 32-byte `operations` bitmap and 
 It works offline. It has no dependencies, needs no private key, and never builds, signs or sends a transaction.
 
 ```sh
-npm install https://github.com/Tronergy/tron-permissions/releases/download/v0.1.0/tron-permissions-0.1.0.tgz
+npm install tron-permissions
 ```
 
 Node.js 20 or newer, ES modules and CommonJS, with types.
