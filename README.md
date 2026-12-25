@@ -191,7 +191,7 @@ Input that cannot be read, such as a broken address or a bitmap that is not 32 b
 
 ## About Tronergy
 
-[Tronergy](https://docs.tronergy.io) made this library. It is not an official TRON project. We rent out TRON energy. The library needs neither us nor rented energy, and it sends nothing to anyone.
+[Tronergy](https://tronergy.io) made this library. It is not an official TRON project. We rent out TRON energy. The library needs neither us nor rented energy, and it sends nothing to anyone.
 
 A key limited to `DelegateResourceContract` and `UnDelegateResourceContract`, as in the first example, is useful in any energy setup, also with your own staked TRX. Renting energy can help if you send many token transfers and have no staked TRX. It does not help with permission updates: their fee is paid in TRX, whatever energy you have. It also does not help if your own stake already covers your transfers.
 
