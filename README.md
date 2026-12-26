@@ -9,6 +9,8 @@ For everyone who has met one of these:
 
 This library turns contract type names into the 32-byte `operations` bitmap and back, shows what a permission update changes, warns about known mistakes, and explains why a signature is refused.
 
+One use is a key that may only delegate energy to the wallets that send USDT. In December 2026 each transfer needs 64,285 energy if the recipient holds USDT and 130,285 if it holds none. Without that energy the wallet burns 6.4285 or 13.0285 TRX, plus up to 0.345 TRX for bandwidth. Setting the permission costs 100 TRX for each update. You can read this price on any node: `getUpdateAccountPermissionFee` in `wallet/getchainparameters`.
+
 It works offline. It has no dependencies, needs no private key, and never builds, signs or sends a transaction.
 
 ```sh
