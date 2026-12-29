@@ -1,5 +1,7 @@
 # tron-permissions: TRON multisig permissions without hand-made hex
 
+English | [Русский](https://github.com/Tronergy/tron-permissions/blob/main/README.ru.md)
+
 For everyone who has met one of these:
 
 - `Validate signature error: ... is signed by T... but it is not contained of permission`
